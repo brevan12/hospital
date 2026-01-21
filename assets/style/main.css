@@ -1,0 +1,102 @@
+.navbar{
+            background-color: deepskyblue;
+            padding: 15px 30px;
+        }
+        .nav-menu{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+        .nav-link {
+            text-decoration: none;
+            font-size: 25px;
+            font-family: "Droid Serif",serif;
+            padding: 20px;
+
+        }
+        .nav-link:hover{
+            background-color: beige;
+            border-radius: 20px;
+        }
+        .signup-btn:hover{
+            color: sienna;
+            background-color: gold;
+        }
+        .signup-btn{
+            color: black;
+            border-radius: 15px;
+            padding: 15px;
+            cursor: pointer;
+        }
+        main{
+            background-color: skyblue;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 1000px;
+        }
+        h1{
+            text-decoration: underline;
+            text-align: center;
+            font-size: 32px;
+            font-family: Arial,serif;
+        }
+        .hero-image{
+            background-image: url("hospital-ward-1338585.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 440px;
+            border-radius: 5px;
+        }
+        .hero-text{
+            font-size: 25px;
+            color: black;
+            font-family: Arial, serif;
+            text-align: center;
+            font-weight: bold;
+            position: relative;
+            top: 50%;
+        }
+        .content{
+            margin-bottom: 10px;
+            color: black;
+            background-color: aqua;
+            justify-content: left;
+            text-decoration: none;
+            font-family: "Droid Sans Mono",serif;
+            font-size: medium;
+            border-radius: 15px;
+        }
+        p{
+            background-color: beige;
+            font-weight: normal;
+        }
+        .content h1{
+            font-weight: bold;
+            font-size: 25px;
+            font-family: "Noto Sans Yi",serif;
+            text-decoration: none;
+            background-color: deepskyblue;
+            border-radius: 15px;
+        }
+        iframe{
+            width: 100%;
+        }
+        .youtube{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .hero-image{
+            background: beige;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-text{
+            font-size: 3.2rem;
+            margin-top: 10px;
+        }
+
+
